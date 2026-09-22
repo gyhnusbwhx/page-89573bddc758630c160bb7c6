@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "9028f7c4572d26e74715940d",
+  "owner": "gyhnusbwhx",
+  "repo": "page-89573bddc758630c160bb7c6",
+  "title": "HEY",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "89573bddc758630c160bb7c6",
+      "a": "HEY",
+      "b": "2027官方最新地址导航",
+      "entity": "HEY",
+      "brand": "HEY",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1e7586fb0f0560a69a0128176fd6fb72d4893684900064c90a953b31c603bc64",
+      "content": {
+        "primary_entity": "HEY",
+        "keyword1": "HEY",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择合适的客户端",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "按设备与用量挑好套餐，即可开始配置订阅。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，分别对应 3 台、5 台与 20 台设备在线，月流量从 100GB 到 1000GB。按年付可节省两个月费用，旗舰版包含 IPLC 专线游戏加速优化，团队版支持企业定制路由与专属客户经理。用户可依据设备数量与流媒体、游戏需求选择合适方案。",
+          "AI_FEATURES_INTRO": "从套餐梯度、设备数量与订阅周期三个角度了解 HEY 的订阅结构。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人手机与电脑共用，旗舰版覆盖多设备与流媒体，团队版面向小型办公场景。",
+          "AI_FEATURE_TEXT_2": "每档套餐标注了同时在线设备上限，从 3 台到 20 台，团队版可满足多成员并行使用。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付约合十个月价格，长期使用可选年付降低月均成本。",
+          "AI_FEATURE_TITLE_1": "按用量选套餐",
+          "AI_FEATURE_TITLE_2": "设备数量对应档位",
+          "AI_FEATURE_TITLE_3": "订阅周期与成本",
+          "AI_GUIDE_INTRO": "先确认需求，再导入订阅并完成客户端配置。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "HEY 提供基础版、旗舰版与团队版三档订阅，覆盖 100GB 至 1000GB 月流量与 3 至 20 台设备在线，满足个人流媒体、游戏加速及团队协同等场景。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏优化",
+          "AI_HIGHLIGHT_3": "年付节省约两个月费用",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量、月流量和流媒体或游戏需求，在基础版、旗舰版与团队版中选定套餐。",
+          "AI_STEP_TEXT_2": "核对所选套餐的同时在线设备上限与流量额度，确认满足日常使用场景。",
+          "AI_STEP_TEXT_3": "按照所用客户端的订阅导入文档，将节点信息添加到对应应用并启用连接。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "HEY 订阅选择",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台。如果手机、电脑、平板同时使用，建议从旗舰版起步，避免频繁切换设备登录。",
+          "AI_FAQ_ANSWER_2": "基础版每月 15 元、旗舰版每月 35 元、团队版每月 85 元。按年付分别仅需 150 元、350 元与 850 元，相当于十个月价格使用十二个月。",
+          "AI_FAQ_ANSWER_3": "旗舰版和团队版均提供流媒体解锁与加速优化，其中旗舰版包含 IPLC 专线游戏加速，团队版提供 VIP 专属高带宽节点，具体以节点实际表现为准。",
+          "AI_FAQ_ANSWER_4": "将订阅链接导入 Clash、Surge、Shadowrocket 或 v2rayN 等客户端，更新节点列表后选择合适线路即可连接，各客户端配置方法可参考其使用文档。",
+          "AI_FAQ_ANSWER_5": "月付适合短期尝试，年付折算每月更低。若已确定长期使用，直接选择年付套餐更划算，旗舰版年付还可享受优先工单支持。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个套餐可以同时几台设备使用？",
+          "AI_FAQ_QUESTION_2": "月付和年付价格分别是多少？",
+          "AI_FAQ_QUESTION_3": "哪个套餐支持流媒体和游戏加速？",
+          "AI_FAQ_QUESTION_4": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "如何选择适合自己的付费周期？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hj367c.cn",
+    "host": "hj367c.cn"
+  },
+  "file_hashes": {
+    "index.html": "43861a55ff8329cfc2bbcce690c1dd5a8e38673a04bcd54dc873e9a9bf028eb9",
+    "sitemap.xml": "95234347ef8e7614a4437a1596d676e18234feeeebb1e4ce8fa675d0d993b79b",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "059c82f3204257c32ffd6f36c958aede207a0dae3230f4cfefddd3ba3aa9daaf",
+    "robots.txt": "1e39712ae731e8eda26e657dc654661983d0a3a565285e9525fc2a44d3563551",
+    "3b84fabcc596fd925f3a5dfe3d2638b4.txt": "6d4b71e275058c864fbd16b4ee9450a2af292ccd93c82da3d90f28401847d58d"
+  },
+  "revision": "1eb0b2e9d207ac80730769afdd2828ebcbadd51d5cf95f2861c7895693751218"
+}
